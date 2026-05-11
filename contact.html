@@ -1,0 +1,188 @@
+<!DOCTYPE strict html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أثاث مودرن | تواصل معنا</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .page-header {
+            padding: 150px 5% 50px;
+            background-color: var(--primary);
+            color: #fff;
+            text-align: center;
+        }
+        .contact-section {
+            padding: var(--section-padding) 5%;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+        }
+        .contact-form {
+            background: var(--surface);
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: var(--shadow-md);
+        }
+        .form-group {
+            margin-bottom: 20px;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 500;
+        }
+        .form-group input, .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid var(--border);
+            border-radius: 4px;
+            font-family: var(--font-body);
+        }
+        .form-group textarea {
+            height: 150px;
+            resize: vertical;
+        }
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+        .info-card {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            background: var(--surface);
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: var(--shadow-sm);
+        }
+        .info-card i {
+            font-size: 2rem;
+            color: var(--secondary);
+        }
+        .map-container {
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: var(--shadow-md);
+            height: 300px;
+        }
+        
+        /* Notification styles */
+        #notification {
+            position: fixed;
+            bottom: -100px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--success);
+            color: white;
+            padding: 15px 30px;
+            border-radius: 4px;
+            box-shadow: var(--shadow-lg);
+            transition: var(--transition);
+            z-index: 1000;
+        }
+        #notification.show {
+            bottom: 30px;
+        }
+
+        @media (max-width: 768px) {
+            .contact-section { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar sticky">
+        <div class="nav-logo"><i class="fa-solid fa-couch"></i> DreamHouse</div>
+        <ul class="nav-links">
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="services.html">خدماتنا</a></li>
+            <li><a href="products.html">منتجات</a></li>
+
+            <li><a href="offers.html">عروض</a></li>
+            <li><a href="about.html">عن الشركة</a></li>
+            <li><a href="contact.html" class="active">تواصل معنا</a></li>
+        </ul>
+        <div class="mobile-menu-btn"><i class="fa-solid fa-bars"></i></div>
+    </nav>
+
+    <header class="page-header">
+        <h1>تواصل معنا</h1>
+        <p>نحن هنا للرد على استفساراتكم ومساعدتكم</p>
+    </header>
+
+    <section class="contact-section">
+        <!-- Contact Form -->
+        <div class="contact-form scroll-animate">
+            <h2 style="margin-bottom: 20px; color: var(--primary);">أرسل لنا رسالة</h2>
+            <div id="form-errors" style="background: #ffebee; color: #c62828; padding: 10px; border-radius: 4px; margin-bottom: 15px; display: none;"></div>
+            <form id="contactForm" novalidate>
+                <div class="form-group">
+                    <label for="name">الاسم الكامل</label>
+                    <input type="text" id="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">البريد الإلكتروني</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">رقم الهاتف</label>
+                    <input type="tel" id="phone" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">الرسالة</label>
+                    <textarea id="message" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">إرسال الرسالة</button>
+            </form>
+        </div>
+
+        <!-- Contact Info & Map -->
+        <div class="contact-info scroll-animate">
+            <div class="info-card">
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                    <h4>العنوان</h4>
+                    <p>شارع الملك فهد، الرياض، المملكة العربية السعودية</p>
+                </div>
+            </div>
+            <div class="info-card">
+                <i class="fa-solid fa-phone"></i>
+                <div>
+                    <h4>رقم الهاتف</h4>
+                    <p dir="ltr">+966 50 123 4567</p>
+                </div>
+            </div>
+            <div class="info-card">
+                <i class="fa-solid fa-envelope"></i>
+                <div>
+                    <h4>البريد الإلكتروني</h4>
+                    <p><a href="mailto:info@dreamhouse.com" style="color: var(--text-color);">info@dreamhouse.com</a></p>
+                </div>
+            </div>
+
+            <!-- Map -->
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1m2!1s0x3e2f03890d489399%3A0xba974d1c98e79fd5!2sRiyadh%20Saudi%20Arabia!5e0!3m2!1sen!2s!4v1689000000000!5m2!1sen!2s" 
+                    width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Notification -->
+    <div id="notification">تم إرسال رسالتك بنجاح! سنتواصل معك قريباً.</div>
+
+    <footer>
+        <div class="footer-bottom">
+            <p>&copy; 2026 DreamHouse. جميع الحقوق محفوظة. تنفيذ وتصميم: مياده</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

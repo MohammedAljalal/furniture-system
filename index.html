@@ -1,0 +1,185 @@
+<!DOCTYPE strict html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>أثاث مودرن | الرئيسية</title>
+    <meta name="description" content="موقع أثاث حديث وعصري يلبي جميع احتياجاتك.">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="nav-logo">
+            <i class="fa-solid fa-couch"></i> DreamHouse
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">الرئيسية</a></li>
+            <li><a href="services.html">خدماتنا</a></li>
+            <li><a href="products.html">منتجات</a></li>
+
+            <li><a href="offers.html">عروض</a></li>
+            <li><a href="about.html">عن الشركة</a></li>
+            <li><a href="contact.html">تواصل معنا</a></li>
+        </ul>
+        <div class="nav-icons">
+            <i class="fa-solid fa-moon dark-mode-toggle" title="تغيير المظهر" style="cursor: pointer;"></i>
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <i class="fa-solid fa-user"></i>
+            <i class="fa-solid fa-cart-shopping"></i>
+        </div>
+        <div class="mobile-menu-btn">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Hero Slider -->
+    <section class="hero">
+        <div class="hero-slide active">
+            <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80" alt="غرفة معيشة">
+            <div class="hero-content">
+                <h1>أناقة وراحة في كل زاوية</h1>
+                <p>اكتشف مجموعتنا الجديدة من الأثاث العصري الذي يضفي لمسة من الفخامة على منزلك.</p>
+                <a href="products.html" class="btn btn-primary">تسوق الآن</a>
+                <a href="#featured" class="btn btn-secondary" style="margin-right: 10px;">شاهد المميز</a>
+            </div>
+        </div>
+        <div class="hero-slide">
+            <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80" alt="أثاث مودرن">
+            <div class="hero-content">
+                <h1>تصاميم تناسب ذوقك الرفيع</h1>
+                <p>استمتع بخصومات تصل إلى 50% على تشكيلة مختارة من غرف النوم والصالونات.</p>
+                <a href="offers.html" class="btn btn-secondary">شاهد العروض</a>
+            </div>
+        </div>
+        
+        <div class="hero-controls">
+            <div class="dot active"></div>
+            <div class="dot"></div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories">
+        <h2 class="section-title scroll-animate">تسوق حسب الغرفة</h2>
+        <div class="category-grid">
+            <div class="category-card scroll-animate" onclick="location.href='products.html?category=living'">
+                <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="صالونات">
+                <h3>صالونات</h3>
+            </div>
+            <div class="category-card scroll-animate" style="transition-delay: 0.1s" onclick="location.href='products.html?category=bedroom'">
+                <img src="https://images.unsplash.com/photo-1505693314120-0d443867891c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="غرف نوم">
+                <h3>غرف نوم</h3>
+            </div>
+            <div class="category-card scroll-animate" style="transition-delay: 0.2s" onclick="location.href='products.html?category=kitchen'">
+                <img src="https://images.unsplash.com/photo-1556910103-1c02745a872f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="مطابخ">
+                <h3>مطابخ</h3>
+            </div>
+            <div class="category-card scroll-animate" style="transition-delay: 0.3s" onclick="location.href='products.html?category=office'">
+                <img src="https://images.unsplash.com/photo-1524758631624-e2822e304c36?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="مكاتب">
+                <h3>مكاتب</h3>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section id="featured" class="featured-products">
+        <h2 class="section-title scroll-animate">المنتجات المميزة</h2>
+        <div class="carousel-container" style="padding: 0 5%;">
+            <div class="product-grid carousel-track">
+            <!-- Product 1 -->
+            <div class="product-card scroll-animate">
+                <div class="product-image img-loader-container">
+                    <img src="https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="كرسي مريح">
+                    <div class="product-overlay">
+                        <button class="btn btn-primary">أضف إلى السلة</button>
+                        <button class="btn btn-outline">عرض التفاصيل</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <div class="product-category">صالونات</div>
+                    <h3 class="product-title">كرسي استرخاء مودرن</h3>
+                    <div class="product-price">1,200 ريال</div>
+                </div>
+            </div>
+            
+            <!-- Product 2 -->
+            <div class="product-card scroll-animate" style="transition-delay: 0.1s">
+                <div class="product-image img-loader-container">
+                    <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="سرير مزدوج">
+                    <div class="product-overlay">
+                        <button class="btn btn-primary">أضف إلى السلة</button>
+                        <button class="btn btn-outline">عرض التفاصيل</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <div class="product-category">غرف نوم</div>
+                    <h3 class="product-title">سرير كينج سايز</h3>
+                    <div class="product-price">3,500 ريال</div>
+                </div>
+            </div>
+
+            <!-- Product 3 -->
+            <div class="product-card scroll-animate" style="transition-delay: 0.2s">
+                <div class="product-image img-loader-container">
+                    <img src="https://images.unsplash.com/photo-1519961655809-36fa35698c00?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="أريكة">
+                    <div class="product-overlay">
+                        <button class="btn btn-primary">أضف إلى السلة</button>
+                        <button class="btn btn-outline">عرض التفاصيل</button>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <div class="product-category">صالونات</div>
+                    <h3 class="product-title">أريكة ثلاثية</h3>
+                    <div class="product-price">2,800 ريال</div>
+                </div>
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <div class="nav-logo" style="color: #fff; margin-bottom: 20px;">
+                    <i class="fa-solid fa-couch"></i> DreamHouse
+                </div>
+                <p>نحن نقدم أفضل أنواع الأثاث العصري الذي يجمع بين الجودة والتصميم الأنيق لتلبية جميع احتياجاتك.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>روابط سريعة</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="services.html">خدماتنا</a></li>
+                    <li><a href="products.html">منتجاتنا</a></li>
+                    <li><a href="offers.html">العروض الحالية</a></li>
+                    <li><a href="about.html">عن الشركة</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>تواصل معنا</h4>
+                <ul class="footer-links">
+                    <li><i class="fa-solid fa-location-dot"></i> شارع الملك فهد، الرياض</li>
+                    <li><i class="fa-solid fa-phone"></i> +966 50 123 4567</li>
+                    <li><i class="fa-solid fa-envelope"></i> info@dreamhouse.com</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 DreamHouse. جميع الحقوق محفوظة. تنفيذ وتصميم: مياده</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

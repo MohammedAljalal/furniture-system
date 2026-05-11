@@ -1,0 +1,135 @@
+<!DOCTYPE strict html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DreamHouse | خدماتنا</title>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <style>
+        .page-header {
+            padding: 150px 5% 50px;
+            background-color: var(--primary);
+            color: #fff;
+            text-align: center;
+        }
+        .services-section {
+            padding: var(--section-padding) 5%;
+        }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        .service-card {
+            background: var(--surface);
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: var(--shadow-md);
+            text-align: center;
+            transition: var(--transition);
+        }
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-lg);
+        }
+        .service-card i {
+            font-size: 3rem;
+            color: var(--secondary);
+            margin-bottom: 20px;
+        }
+        .service-card h3 {
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+        .media-section {
+            padding: var(--section-padding) 5%;
+            background: var(--bg-color);
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar sticky">
+        <div class="nav-logo"><i class="fa-solid fa-couch"></i> DreamHouse</div>
+        <ul class="nav-links">
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="services.html" class="active">خدماتنا</a></li>
+            <li><a href="products.html">منتجات</a></li>
+
+            <li><a href="offers.html">عروض</a></li>
+            <li><a href="about.html">عن الشركة</a></li>
+            <li><a href="contact.html">تواصل معنا</a></li>
+        </ul>
+        <div class="nav-icons">
+            <i class="fa-solid fa-moon dark-mode-toggle" title="تغيير المظهر" style="cursor: pointer;"></i>
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <i class="fa-solid fa-user"></i>
+            <i class="fa-solid fa-cart-shopping"></i>
+        </div>
+        <div class="mobile-menu-btn"><i class="fa-solid fa-bars"></i></div>
+    </nav>
+
+    <!-- Header -->
+    <header class="page-header">
+        <h1>خدماتنا المميزة</h1>
+        <p>نقدم لك باقة متكاملة من الخدمات لتجربة تسوق لا تنسى</p>
+    </header>
+
+    <!-- Main Content -->
+    <section class="services-section">
+        <h2 class="section-title text-center" style="text-align: center;">ماذا نقدم لك؟</h2>
+        <!-- Dynamic Content Container -->
+        <div class="services-grid" id="servicesGrid">
+            <!-- Services will be populated here via JavaScript -->
+        </div>
+    </section>
+
+    <!-- Embedded Media -->
+    <section class="media-section">
+        <h2 style="margin-bottom: 30px; color: var(--primary);">جولة في معارضنا</h2>
+        <div class="video-container">
+            <iframe src="https://www.youtube.com/embed/bN5H0-B_E8k?rel=0&modestbranding=1" title="جولة في معرض الأثاث" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <div class="nav-logo" style="color: #fff; margin-bottom: 20px;">
+                    <i class="fa-solid fa-couch"></i> DreamHouse
+                </div>
+                <p>نحن نقدم أفضل أنواع الأثاث العصري الذي يجمع بين الجودة والتصميم الأنيق لتلبية جميع احتياجاتك.</p>
+            </div>
+            <div class="footer-col">
+                <h4>روابط سريعة</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="services.html">خدماتنا</a></li>
+                    <li><a href="products.html">منتجاتنا</a></li>
+                    <li><a href="offers.html">العروض الحالية</a></li>
+                    <li><a href="about.html">عن الشركة</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>تواصل معنا</h4>
+                <ul class="footer-links">
+                    <li><i class="fa-solid fa-location-dot"></i> شارع الملك فهد، الرياض</li>
+                    <li><i class="fa-solid fa-phone"></i> +966 50 123 4567</li>
+                    <li><i class="fa-solid fa-envelope"></i> <a href="mailto:info@dreamhouse.com" style="color: var(--text-color);">info@dreamhouse.com</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 DreamHouse. جميع الحقوق محفوظة. تنفيذ وتصميم: مياده</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
